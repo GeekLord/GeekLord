@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-30T13:51:17+00:00",
+  "generated_at": "2026-12-01T19:01:35+00:00",
   "timezone": "Asia/Kolkata (IST)",
-  "sample": 240,
+  "sample": 239,
   "hours": [
     {
       "hour": 0,
@@ -13,11 +13,11 @@
     },
     {
       "hour": 2,
-      "events": 43
+      "events": 42
     },
     {
       "hour": 3,
-      "events": 10
+      "events": 9
     },
     {
       "hour": 4,
@@ -45,7 +45,7 @@
     },
     {
       "hour": 10,
-      "events": 13
+      "events": 16
     },
     {
       "hour": 11,
@@ -57,11 +57,11 @@
     },
     {
       "hour": 13,
-      "events": 33
+      "events": 31
     },
     {
       "hour": 14,
-      "events": 4
+      "events": 3
     },
     {
       "hour": 15,
@@ -89,7 +89,7 @@
     },
     {
       "hour": 21,
-      "events": 0
+      "events": 1
     },
     {
       "hour": 22,
