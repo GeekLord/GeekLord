@@ -1,81 +1,81 @@
 {
-  "generated_at": "2026-12-03T02:28:57+00:00",
+  "generated_at": "2026-12-03T12:46:22+00:00",
   "basis": "own non-fork repositories, counted by primary language",
   "by_repo": [
     {
       "name": "Python",
       "repos": 9,
-      "share": 31.03,
+      "share": 29.03,
       "detail": "9 repos",
       "bytes": 988247
     },
     {
+      "name": "JavaScript",
+      "repos": 7,
+      "share": 22.58,
+      "detail": "7 repos",
+      "bytes": 326808
+    },
+    {
       "name": "TypeScript",
       "repos": 5,
-      "share": 17.24,
+      "share": 16.13,
       "detail": "5 repos",
       "bytes": 1965112
     },
     {
-      "name": "JavaScript",
-      "repos": 5,
-      "share": 17.24,
-      "detail": "5 repos",
-      "bytes": 316257
-    },
-    {
       "name": "HTML",
       "repos": 3,
-      "share": 10.34,
+      "share": 9.68,
       "detail": "3 repos",
-      "bytes": 3142895
+      "bytes": 3143015
     },
     {
       "name": "Shell",
       "repos": 2,
-      "share": 6.9,
+      "share": 6.45,
       "detail": "2 repos",
       "bytes": 20089
     },
     {
       "name": "C#",
       "repos": 1,
-      "share": 3.45,
+      "share": 3.23,
       "detail": "1 repo",
       "bytes": 329550
     },
     {
       "name": "Java",
       "repos": 1,
-      "share": 3.45,
+      "share": 3.23,
       "detail": "1 repo",
       "bytes": 400773
     },
     {
       "name": "Astro",
       "repos": 1,
-      "share": 3.45,
+      "share": 3.23,
       "detail": "1 repo",
       "bytes": 82211
     },
     {
       "name": "PowerShell",
       "repos": 1,
-      "share": 3.45,
+      "share": 3.23,
       "detail": "1 repo",
       "bytes": 27499
     },
     {
       "name": "PHP",
       "repos": 1,
-      "share": 3.45,
+      "share": 3.23,
       "detail": "1 repo",
       "bytes": 16888
     },
     {
       "name": "Docs / config",
       "repos": 3,
-      "share": 9.38,
+      "share": 8.82,
       "detail": "3 repos",
       "bytes": 0
     }
@@ -83,7 +83,7 @@
   "by_bytes": [
     {
       "name": "HTML",
-      "bytes": 3142895
+      "bytes": 3143015
     },
     {
       "name": "TypeScript",
@@ -103,7 +103,7 @@
     },
     {
       "name": "JavaScript",
-      "bytes": 316257
+      "bytes": 326808
     },
     {
       "name": "Roff",
