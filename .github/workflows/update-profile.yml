@@ -78,7 +78,9 @@ jobs:
           git commit -m "chore(profile): refresh generated assets" \
                      -m "Rebuilt from the GitHub API by .github/workflows/update-profile.yml." \
                      -m "Trigger: ${{ github.event_name }}${{ github.event.inputs.reason }}"
-          git push
+          # Other workflows (e.g. tribal-rhythms.yml) also push to this branch.
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
           echo "changed=true" >> "$GITHUB_OUTPUT"
 
       - name: Summarise
