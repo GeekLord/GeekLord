@@ -331,6 +331,14 @@ instruments. <b>10,000 migrant youths surveyed</b> across more than ten Indian s
 
 <br>
 
+<!-- ═══════════════ TRIBAL RHYTHMS (auto-updated by .github/workflows/tribal-rhythms.yml) ═══════════════ -->
+
+<!-- TRIBAL-RHYTHMS:START -->
+<!-- tr-updated: never -->
+<!-- TRIBAL-RHYTHMS:END -->
+
+<br>
+
 <!-- ═══════════════ CREDENTIALS ═══════════════ -->
 
 <div align="center">

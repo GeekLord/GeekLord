@@ -1,0 +1,61 @@
+name: Tribal Rhythms feed
+
+# Refreshes only the TRIBAL-RHYTHMS section of README.md from the channel's
+# public RSS feed. Two slots a few hours apart; the second is a backup and
+# exits cleanly when the first already wrote today's IST entry.
+
+on:
+  schedule:
+    # 01:51 UTC = 07:21 AM IST
+    - cron: '51 1 * * *'
+    # 08:11 UTC = 01:41 PM IST (backup)
+    - cron: '11 8 * * *'
+  workflow_dispatch:
+    inputs:
+      force_update:
+        description: 'Rewrite the section even if it already shows today (IST)'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tribal-rhythms
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+
+      - name: Refresh the Tribal Rhythms section
+        env:
+          FORCE_UPDATE: ${{ inputs.force_update == true }}
+          # Optional. When unset this is an empty string and the script uses RSS only.
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: node scripts/tribal_rhythms.mjs
+
+      - name: Commit and push
+        env:
+          BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          set -euo pipefail
+          git config user.name "GeekLord"
+          git config user.email "214471+GeekLord@users.noreply.github.com"
+          git add README.md
+          if git diff --cached --quiet; then
+            echo "Nothing to commit."
+            exit 0
+          fi
+          git commit -m "chore(profile): refresh Tribal Rhythms videos ($(TZ=Asia/Kolkata date +%Y-%m-%d))"
+          git pull --rebase origin "$BRANCH"
+          git push origin "HEAD:$BRANCH"
