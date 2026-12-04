@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-03T13:05:38+00:00",
+  "generated_at": "2026-12-04T04:25:49+00:00",
   "timezone": "Asia/Kolkata (IST)",
-  "sample": 236,
+  "sample": 235,
   "hours": [
     {
       "hour": 0,
@@ -9,7 +9,7 @@
     },
     {
       "hour": 1,
-      "events": 18
+      "events": 17
     },
     {
       "hour": 2,
