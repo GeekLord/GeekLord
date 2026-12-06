@@ -334,10 +334,10 @@ instruments. <b>10,000 migrant youths surveyed</b> across more than ten Indian s
 <!-- ═══════════════ TRIBAL RHYTHMS (auto-updated by .github/workflows/tribal-rhythms.yml) ═══════════════ -->
 
 <!-- TRIBAL-RHYTHMS:START -->
-<!-- tr-updated: 2026-12-05 -->
+<!-- tr-updated: 2026-12-06 -->
 <div align="center">
 <h2>Tribal Rhythms, latest on YouTube</h2>
-<p><sub><a href="https://www.youtube.com/@Tribal_Rhythms">@Tribal_Rhythms</a> · 15 latest uploads · 516 views across them · last updated 2026-12-05 (IST)</sub></p>
+<p><sub><a href="https://www.youtube.com/@Tribal_Rhythms">@Tribal_Rhythms</a> · 15 latest uploads · 520 views across them · last updated 2026-12-06 (IST)</sub></p>
 <table>
   <tr>
     <td align="center" width="20%" valign="top">
@@ -358,7 +358,7 @@ instruments. <b>10,000 migrant youths surveyed</b> across more than ten Indian s
     <td align="center" width="20%" valign="top">
       <a href="https://www.youtube.com/watch?v=mB6DFWVOUOw"><img src="https://i.ytimg.com/vi/mB6DFWVOUOw/hqdefault.jpg" alt="Night Rainforest Ritual Music &amp; Deep Bass 🌿 Canopy Rite" width="100%"></a><br>
       <sub><a href="https://www.youtube.com/watch?v=mB6DFWVOUOw"><b>Night Rainforest Ritual Music &amp; Deep Bass 🌿 Canopy Rite</b></a></sub><br>
-      <sub>26 Nov 2026 · 12 views</sub>
+      <sub>26 Nov 2026 · 14 views</sub>
     </td>
     <td align="center" width="20%" valign="top">
       <a href="https://www.youtube.com/shorts/BBUyL59pm98"><img src="https://i.ytimg.com/vi/BBUyL59pm98/hqdefault.jpg" alt="Arabic Storm Chant 🌊 Pull the oar! Shidd il-Mijdaf #shorts" width="100%"></a><br>
