@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T18:23:56+00:00",
+  "generated_at": "2026-12-11T19:43:59+00:00",
   "basis": "own non-fork repositories, counted by primary language",
   "by_repo": [
     {
@@ -28,7 +28,7 @@
       "repos": 3,
       "share": 9.68,
       "detail": "3 repos",
-      "bytes": 3142958
+      "bytes": 3142970
     },
     {
       "name": "Shell",
@@ -83,7 +83,7 @@
   "by_bytes": [
     {
       "name": "HTML",
-      "bytes": 3142958
+      "bytes": 3142970
     },
     {
       "name": "TypeScript",
