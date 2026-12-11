@@ -334,21 +334,26 @@ instruments. <b>10,000 migrant youths surveyed</b> across more than ten Indian s
 <!-- ═══════════════ TRIBAL RHYTHMS (auto-updated by .github/workflows/tribal-rhythms.yml) ═══════════════ -->
 
 <!-- TRIBAL-RHYTHMS:START -->
-<!-- tr-updated: 2026-12-10 -->
+<!-- tr-updated: 2026-12-11 -->
 <div align="center">
 <h2>Tribal Rhythms, latest on YouTube</h2>
-<p><sub><a href="https://www.youtube.com/@Tribal_Rhythms">@Tribal_Rhythms</a> · 15 latest uploads · 528 views across them · last updated 2026-12-10 (IST)</sub></p>
+<p><sub><a href="https://www.youtube.com/@Tribal_Rhythms">@Tribal_Rhythms</a> · 15 latest uploads · 513 views across them · last updated 2026-12-11 (IST)</sub></p>
 <table>
   <tr>
     <td align="center" width="20%" valign="top">
+      <a href="https://www.youtube.com/shorts/axq0sTJMzYU"><img src="https://i.ytimg.com/vi/axq0sTJMzYU/hqdefault.jpg" alt="Heavy Bass Drop Teaser 🌑 Wolves of the Black Mountain #Shorts" width="100%"></a><br>
+      <sub><a href="https://www.youtube.com/shorts/axq0sTJMzYU"><b>Heavy Bass Drop Teaser 🌑 Wolves of the Black Mountain #Shorts</b></a></sub><br>
+      <sub>10 Dec 2026 · 4 views</sub>
+    </td>
+    <td align="center" width="20%" valign="top">
       <a href="https://www.youtube.com/watch?v=0WOvJ9S29Tk"><img src="https://i.ytimg.com/vi/0WOvJ9S29Tk/hqdefault.jpg" alt="30 Min Dark Ritual Music &amp; Heavy Bass 🌑 Ancient Tribal Chants Mix" width="100%"></a><br>
       <sub><a href="https://www.youtube.com/watch?v=0WOvJ9S29Tk"><b>30 Min Dark Ritual Music &amp; Heavy Bass 🌑 Ancient Tribal Chants Mix</b></a></sub><br>
-      <sub>08 Dec 2026 · 13 views</sub>
+      <sub>08 Dec 2026 · 20 views</sub>
     </td>
     <td align="center" width="20%" valign="top">
       <a href="https://www.youtube.com/watch?v=r3Q4yXVBKwY"><img src="https://i.ytimg.com/vi/r3Q4yXVBKwY/hqdefault.jpg" alt="30 Min Tribal Running Mix 136-152 BPM 🔥 Warpath Sessions" width="100%"></a><br>
       <sub><a href="https://www.youtube.com/watch?v=r3Q4yXVBKwY"><b>30 Min Tribal Running Mix 136-152 BPM 🔥 Warpath Sessions</b></a></sub><br>
-      <sub>06 Dec 2026 · 33 views</sub>
+      <sub>06 Dec 2026 · 40 views</sub>
     </td>
     <td align="center" width="20%" valign="top">
       <a href="https://www.youtube.com/shorts/dqunRGYuw-c"><img src="https://i.ytimg.com/vi/dqunRGYuw-c/hqdefault.jpg" alt="Calm Sleep Music 🌌 Breathe with the aurora #shorts" width="100%"></a><br>
@@ -358,12 +363,7 @@ instruments. <b>10,000 migrant youths surveyed</b> across more than ten Indian s
     <td align="center" width="20%" valign="top">
       <a href="https://www.youtube.com/watch?v=stJQs81lUd0"><img src="https://i.ytimg.com/vi/stJQs81lUd0/hqdefault.jpg" alt="Calm Sleep Music with Soft Drums 🌌 Aurora Breath" width="100%"></a><br>
       <sub><a href="https://www.youtube.com/watch?v=stJQs81lUd0"><b>Calm Sleep Music with Soft Drums 🌌 Aurora Breath</b></a></sub><br>
-      <sub>28 Nov 2026 · 23 views</sub>
-    </td>
-    <td align="center" width="20%" valign="top">
-      <a href="https://www.youtube.com/shorts/_06REsnJNO0"><img src="https://i.ytimg.com/vi/_06REsnJNO0/hqdefault.jpg" alt="Rainforest Ritual Music 🌿 The jungle starts to chant #shorts" width="100%"></a><br>
-      <sub><a href="https://www.youtube.com/shorts/_06REsnJNO0"><b>Rainforest Ritual Music 🌿 The jungle starts to chant #shorts</b></a></sub><br>
-      <sub>26 Nov 2026 · 50 views</sub>
+      <sub>28 Nov 2026 · 25 views</sub>
     </td>
   </tr>
 </table>
