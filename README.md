@@ -334,12 +334,17 @@ instruments. <b>10,000 migrant youths surveyed</b> across more than ten Indian s
 <!-- ═══════════════ TRIBAL RHYTHMS (auto-updated by .github/workflows/tribal-rhythms.yml) ═══════════════ -->
 
 <!-- TRIBAL-RHYTHMS:START -->
-<!-- tr-updated: 2026-12-12 -->
+<!-- tr-updated: 2026-12-13 -->
 <div align="center">
 <h2>Tribal Rhythms, latest on YouTube</h2>
-<p><sub><a href="https://www.youtube.com/@Tribal_Rhythms">@Tribal_Rhythms</a> · 15 latest uploads · 531 views across them · last updated 2026-12-12 (IST)</sub></p>
+<p><sub><a href="https://www.youtube.com/@Tribal_Rhythms">@Tribal_Rhythms</a> · 15 latest uploads · 530 views across them · last updated 2026-12-13 (IST)</sub></p>
 <table>
   <tr>
+    <td align="center" width="20%" valign="top">
+      <a href="https://www.youtube.com/watch?v=SbYbuzmz1Is"><img src="https://i.ytimg.com/vi/SbYbuzmz1Is/hqdefault.jpg" alt="Primal Tribal Drums &amp; Deep Bass 🔥 Ritual of the First Fire (140 BPM)" width="100%"></a><br>
+      <sub><a href="https://www.youtube.com/watch?v=SbYbuzmz1Is"><b>Primal Tribal Drums &amp; Deep Bass 🔥 Ritual of the First Fire (140 BPM)</b></a></sub><br>
+      <sub>12 Dec 2026 · 0 views</sub>
+    </td>
     <td align="center" width="20%" valign="top">
       <a href="https://www.youtube.com/shorts/axq0sTJMzYU"><img src="https://i.ytimg.com/vi/axq0sTJMzYU/hqdefault.jpg" alt="Heavy Bass Drop Teaser 🌑 Wolves of the Black Mountain #Shorts" width="100%"></a><br>
       <sub><a href="https://www.youtube.com/shorts/axq0sTJMzYU"><b>Heavy Bass Drop Teaser 🌑 Wolves of the Black Mountain #Shorts</b></a></sub><br>
@@ -348,22 +353,17 @@ instruments. <b>10,000 migrant youths surveyed</b> across more than ten Indian s
     <td align="center" width="20%" valign="top">
       <a href="https://www.youtube.com/watch?v=0WOvJ9S29Tk"><img src="https://i.ytimg.com/vi/0WOvJ9S29Tk/hqdefault.jpg" alt="30 Min Dark Ritual Music &amp; Heavy Bass 🌑 Ancient Tribal Chants Mix" width="100%"></a><br>
       <sub><a href="https://www.youtube.com/watch?v=0WOvJ9S29Tk"><b>30 Min Dark Ritual Music &amp; Heavy Bass 🌑 Ancient Tribal Chants Mix</b></a></sub><br>
-      <sub>08 Dec 2026 · 27 views</sub>
+      <sub>08 Dec 2026 · 29 views</sub>
     </td>
     <td align="center" width="20%" valign="top">
       <a href="https://www.youtube.com/watch?v=r3Q4yXVBKwY"><img src="https://i.ytimg.com/vi/r3Q4yXVBKwY/hqdefault.jpg" alt="30 Min Tribal Running Mix 136-152 BPM 🔥 Warpath Sessions" width="100%"></a><br>
       <sub><a href="https://www.youtube.com/watch?v=r3Q4yXVBKwY"><b>30 Min Tribal Running Mix 136-152 BPM 🔥 Warpath Sessions</b></a></sub><br>
-      <sub>06 Dec 2026 · 42 views</sub>
+      <sub>06 Dec 2026 · 44 views</sub>
     </td>
     <td align="center" width="20%" valign="top">
       <a href="https://www.youtube.com/shorts/dqunRGYuw-c"><img src="https://i.ytimg.com/vi/dqunRGYuw-c/hqdefault.jpg" alt="Calm Sleep Music 🌌 Breathe with the aurora #shorts" width="100%"></a><br>
       <sub><a href="https://www.youtube.com/shorts/dqunRGYuw-c"><b>Calm Sleep Music 🌌 Breathe with the aurora #shorts</b></a></sub><br>
       <sub>28 Nov 2026 · 20 views</sub>
-    </td>
-    <td align="center" width="20%" valign="top">
-      <a href="https://www.youtube.com/watch?v=stJQs81lUd0"><img src="https://i.ytimg.com/vi/stJQs81lUd0/hqdefault.jpg" alt="Calm Sleep Music with Soft Drums 🌌 Aurora Breath" width="100%"></a><br>
-      <sub><a href="https://www.youtube.com/watch?v=stJQs81lUd0"><b>Calm Sleep Music with Soft Drums 🌌 Aurora Breath</b></a></sub><br>
-      <sub>28 Nov 2026 · 26 views</sub>
     </td>
   </tr>
 </table>
