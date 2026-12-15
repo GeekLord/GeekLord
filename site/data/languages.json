@@ -1,81 +1,88 @@
 {
-  "generated_at": "2026-12-14T19:28:05+00:00",
+  "generated_at": "2026-12-15T23:17:25+00:00",
   "basis": "own non-fork repositories, counted by primary language",
   "by_repo": [
     {
       "name": "Python",
       "repos": 9,
-      "share": 29.03,
+      "share": 28.12,
       "detail": "9 repos",
       "bytes": 988247
     },
     {
       "name": "JavaScript",
       "repos": 7,
-      "share": 22.58,
+      "share": 21.88,
       "detail": "7 repos",
       "bytes": 332647
     },
     {
       "name": "TypeScript",
       "repos": 5,
-      "share": 16.13,
+      "share": 15.62,
       "detail": "5 repos",
       "bytes": 1965112
     },
     {
       "name": "HTML",
       "repos": 3,
-      "share": 9.68,
+      "share": 9.38,
       "detail": "3 repos",
-      "bytes": 3142902
+      "bytes": 3143006
     },
     {
       "name": "Shell",
       "repos": 2,
-      "share": 6.45,
+      "share": 6.25,
       "detail": "2 repos",
       "bytes": 20089
     },
     {
+      "name": "Rust",
+      "repos": 1,
+      "share": 3.12,
+      "detail": "1 repo",
+      "bytes": 589969
+    },
+    {
       "name": "C#",
       "repos": 1,
-      "share": 3.23,
+      "share": 3.12,
       "detail": "1 repo",
       "bytes": 329550
     },
     {
       "name": "Java",
       "repos": 1,
-      "share": 3.23,
+      "share": 3.12,
       "detail": "1 repo",
       "bytes": 400773
     },
     {
       "name": "Astro",
       "repos": 1,
-      "share": 3.23,
+      "share": 3.12,
       "detail": "1 repo",
       "bytes": 82211
     },
     {
       "name": "PowerShell",
       "repos": 1,
-      "share": 3.23,
+      "share": 3.12,
       "detail": "1 repo",
-      "bytes": 27499
+      "bytes": 39913
     },
     {
       "name": "PHP",
       "repos": 1,
-      "share": 3.23,
+      "share": 3.12,
       "detail": "1 repo",
       "bytes": 16888
     },
     {
       "name": "Docs / config",
       "repos": 3,
-      "share": 8.82,
+      "share": 8.57,
       "detail": "3 repos",
       "bytes": 0
     }
@@ -83,7 +90,7 @@
   "by_bytes": [
     {
       "name": "HTML",
-      "bytes": 3142902
+      "bytes": 3143006
     },
     {
       "name": "TypeScript",
@@ -92,6 +99,10 @@
     {
       "name": "Python",
       "bytes": 988247
+    },
+    {
+      "name": "Rust",
+      "bytes": 589969
     },
     {
       "name": "Java",
@@ -119,7 +130,7 @@
     },
     {
       "name": "PowerShell",
-      "bytes": 27499
+      "bytes": 39913
     },
     {
       "name": "Shell",
@@ -128,6 +139,10 @@
     {
       "name": "PHP",
       "bytes": 16888
+    },
+    {
+      "name": "Inno Setup",
+      "bytes": 4497
     },
     {
       "name": "Batchfile",
