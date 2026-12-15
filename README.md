@@ -334,16 +334,26 @@ instruments. <b>10,000 migrant youths surveyed</b> across more than ten Indian s
 <!-- ═══════════════ TRIBAL RHYTHMS (auto-updated by .github/workflows/tribal-rhythms.yml) ═══════════════ -->
 
 <!-- TRIBAL-RHYTHMS:START -->
-<!-- tr-updated: 2026-12-14 -->
+<!-- tr-updated: 2026-12-16 -->
 <div align="center">
 <h2>Tribal Rhythms, latest on YouTube</h2>
-<p><sub><a href="https://www.youtube.com/@Tribal_Rhythms">@Tribal_Rhythms</a> · 15 latest uploads · 545 views across them · last updated 2026-12-14 (IST)</sub></p>
+<p><sub><a href="https://www.youtube.com/@Tribal_Rhythms">@Tribal_Rhythms</a> · 15 latest uploads · 660 views across them · last updated 2026-12-16 (IST)</sub></p>
 <table>
   <tr>
     <td align="center" width="20%" valign="top">
+      <a href="https://www.youtube.com/shorts/5UZOsj1_2tY"><img src="https://i.ytimg.com/vi/5UZOsj1_2tY/hqdefault.jpg" alt="Celtic Tribal Drums 🔥 Wait for the drop #Shorts" width="100%"></a><br>
+      <sub><a href="https://www.youtube.com/shorts/5UZOsj1_2tY"><b>Celtic Tribal Drums 🔥 Wait for the drop #Shorts</b></a></sub><br>
+      <sub>15 Dec 2026 · 148 views</sub>
+    </td>
+    <td align="center" width="20%" valign="top">
+      <a href="https://www.youtube.com/watch?v=6vpE7UXd2aY"><img src="https://i.ytimg.com/vi/6vpE7UXd2aY/hqdefault.jpg" alt="Celtic War Drums &amp; Deep Bass 🔥 Stone Circle Rising (Raise the Stones II)" width="100%"></a><br>
+      <sub><a href="https://www.youtube.com/watch?v=6vpE7UXd2aY"><b>Celtic War Drums &amp; Deep Bass 🔥 Stone Circle Rising (Raise the Stones II)</b></a></sub><br>
+      <sub>15 Dec 2026 · 3 views</sub>
+    </td>
+    <td align="center" width="20%" valign="top">
       <a href="https://www.youtube.com/watch?v=SbYbuzmz1Is"><img src="https://i.ytimg.com/vi/SbYbuzmz1Is/hqdefault.jpg" alt="Primal Tribal Drums &amp; Deep Bass 🔥 Ritual of the First Fire (140 BPM)" width="100%"></a><br>
       <sub><a href="https://www.youtube.com/watch?v=SbYbuzmz1Is"><b>Primal Tribal Drums &amp; Deep Bass 🔥 Ritual of the First Fire (140 BPM)</b></a></sub><br>
-      <sub>12 Dec 2026 · 1 views</sub>
+      <sub>12 Dec 2026 · 2 views</sub>
     </td>
     <td align="center" width="20%" valign="top">
       <a href="https://www.youtube.com/shorts/axq0sTJMzYU"><img src="https://i.ytimg.com/vi/axq0sTJMzYU/hqdefault.jpg" alt="Heavy Bass Drop Teaser 🌑 Wolves of the Black Mountain #Shorts" width="100%"></a><br>
@@ -353,17 +363,7 @@ instruments. <b>10,000 migrant youths surveyed</b> across more than ten Indian s
     <td align="center" width="20%" valign="top">
       <a href="https://www.youtube.com/watch?v=0WOvJ9S29Tk"><img src="https://i.ytimg.com/vi/0WOvJ9S29Tk/hqdefault.jpg" alt="30 Min Dark Ritual Music &amp; Heavy Bass 🌑 Ancient Tribal Chants Mix" width="100%"></a><br>
       <sub><a href="https://www.youtube.com/watch?v=0WOvJ9S29Tk"><b>30 Min Dark Ritual Music &amp; Heavy Bass 🌑 Ancient Tribal Chants Mix</b></a></sub><br>
-      <sub>08 Dec 2026 · 33 views</sub>
-    </td>
-    <td align="center" width="20%" valign="top">
-      <a href="https://www.youtube.com/watch?v=r3Q4yXVBKwY"><img src="https://i.ytimg.com/vi/r3Q4yXVBKwY/hqdefault.jpg" alt="30 Min Tribal Running Mix 136-152 BPM 🔥 Warpath Sessions" width="100%"></a><br>
-      <sub><a href="https://www.youtube.com/watch?v=r3Q4yXVBKwY"><b>30 Min Tribal Running Mix 136-152 BPM 🔥 Warpath Sessions</b></a></sub><br>
-      <sub>06 Dec 2026 · 45 views</sub>
-    </td>
-    <td align="center" width="20%" valign="top">
-      <a href="https://www.youtube.com/shorts/dqunRGYuw-c"><img src="https://i.ytimg.com/vi/dqunRGYuw-c/hqdefault.jpg" alt="Calm Sleep Music 🌌 Breathe with the aurora #shorts" width="100%"></a><br>
-      <sub><a href="https://www.youtube.com/shorts/dqunRGYuw-c"><b>Calm Sleep Music 🌌 Breathe with the aurora #shorts</b></a></sub><br>
-      <sub>28 Nov 2026 · 20 views</sub>
+      <sub>08 Dec 2026 · 40 views</sub>
     </td>
   </tr>
 </table>
