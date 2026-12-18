@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T09:57:58+00:00",
+  "generated_at": "2026-12-18T09:43:41+00:00",
   "basis": "own non-fork repositories, counted by primary language",
   "by_repo": [
     {
@@ -28,21 +28,21 @@
       "repos": 3,
       "share": 9.38,
       "detail": "3 repos",
-      "bytes": 3142882
+      "bytes": 3142830
     },
     {
       "name": "Shell",
       "repos": 2,
       "share": 6.25,
       "detail": "2 repos",
-      "bytes": 20089
+      "bytes": 24263
     },
     {
       "name": "C#",
       "repos": 1,
       "share": 3.12,
       "detail": "1 repo",
-      "bytes": 329550
+      "bytes": 345592
     },
     {
       "name": "Rust",
@@ -70,7 +70,7 @@
       "repos": 1,
       "share": 3.12,
       "detail": "1 repo",
-      "bytes": 39913
+      "bytes": 39968
     },
     {
       "name": "PHP",
@@ -90,7 +90,7 @@
   "by_bytes": [
     {
       "name": "HTML",
-      "bytes": 3142882
+      "bytes": 3142830
     },
     {
       "name": "TypeScript",
@@ -109,12 +109,12 @@
       "bytes": 400773
     },
     {
-      "name": "JavaScript",
-      "bytes": 332647
+      "name": "C#",
+      "bytes": 345592
     },
     {
-      "name": "C#",
-      "bytes": 329550
+      "name": "JavaScript",
+      "bytes": 332647
     },
     {
       "name": "Roff",
@@ -130,11 +130,11 @@
     },
     {
       "name": "PowerShell",
-      "bytes": 39913
+      "bytes": 39968
     },
     {
       "name": "Shell",
-      "bytes": 20089
+      "bytes": 24263
     },
     {
       "name": "PHP",
