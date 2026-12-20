@@ -334,10 +334,10 @@ instruments. <b>10,000 migrant youths surveyed</b> across more than ten Indian s
 <!-- ═══════════════ TRIBAL RHYTHMS (auto-updated by .github/workflows/tribal-rhythms.yml) ═══════════════ -->
 
 <!-- TRIBAL-RHYTHMS:START -->
-<!-- tr-updated: 2026-12-19 -->
+<!-- tr-updated: 2026-12-20 -->
 <div align="center">
 <h2>Tribal Rhythms, latest on YouTube</h2>
-<p><sub><a href="https://www.youtube.com/@Tribal_Rhythms">@Tribal_Rhythms</a> · 15 latest uploads · 1.5K views across them · last updated 2026-12-19 (IST)</sub></p>
+<p><sub><a href="https://www.youtube.com/@Tribal_Rhythms">@Tribal_Rhythms</a> · 15 latest uploads · 1.5K views across them · last updated 2026-12-20 (IST)</sub></p>
 <table>
   <tr>
     <td align="center" width="20%" valign="top">
@@ -353,7 +353,7 @@ instruments. <b>10,000 migrant youths surveyed</b> across more than ten Indian s
     <td align="center" width="20%" valign="top">
       <a href="https://www.youtube.com/watch?v=6vpE7UXd2aY"><img src="https://i.ytimg.com/vi/6vpE7UXd2aY/hqdefault.jpg" alt="Celtic War Drums &amp; Deep Bass 🔥 Stone Circle Rising (Raise the Stones II)" width="100%"></a><br>
       <sub><a href="https://www.youtube.com/watch?v=6vpE7UXd2aY"><b>Celtic War Drums &amp; Deep Bass 🔥 Stone Circle Rising (Raise the Stones II)</b></a></sub><br>
-      <sub>15 Dec 2026 · 39 views</sub>
+      <sub>15 Dec 2026 · 42 views</sub>
     </td>
     <td align="center" width="20%" valign="top">
       <a href="https://www.youtube.com/watch?v=SbYbuzmz1Is"><img src="https://i.ytimg.com/vi/SbYbuzmz1Is/hqdefault.jpg" alt="Primal Tribal Drums &amp; Deep Bass 🔥 Ritual of the First Fire (140 BPM)" width="100%"></a><br>
@@ -363,7 +363,7 @@ instruments. <b>10,000 migrant youths surveyed</b> across more than ten Indian s
     <td align="center" width="20%" valign="top">
       <a href="https://www.youtube.com/shorts/axq0sTJMzYU"><img src="https://i.ytimg.com/vi/axq0sTJMzYU/hqdefault.jpg" alt="Heavy Bass Drop Teaser 🌑 Wolves of the Black Mountain #Shorts" width="100%"></a><br>
       <sub><a href="https://www.youtube.com/shorts/axq0sTJMzYU"><b>Heavy Bass Drop Teaser 🌑 Wolves of the Black Mountain #Shorts</b></a></sub><br>
-      <sub>10 Dec 2026 · 15 views</sub>
+      <sub>10 Dec 2026 · 16 views</sub>
     </td>
   </tr>
 </table>
