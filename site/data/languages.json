@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T09:19:37+00:00",
+  "generated_at": "2026-12-20T09:28:33+00:00",
   "basis": "own non-fork repositories, counted by primary language",
   "by_repo": [
     {
@@ -7,7 +7,7 @@
       "repos": 9,
       "share": 28.12,
       "detail": "9 repos",
-      "bytes": 988247
+      "bytes": 977726
     },
     {
       "name": "JavaScript",
@@ -28,7 +28,7 @@
       "repos": 3,
       "share": 9.38,
       "detail": "3 repos",
-      "bytes": 3142922
+      "bytes": 3142910
     },
     {
       "name": "Shell",
@@ -90,7 +90,7 @@
   "by_bytes": [
     {
       "name": "HTML",
-      "bytes": 3142922
+      "bytes": 3142910
     },
     {
       "name": "TypeScript",
@@ -98,7 +98,7 @@
     },
     {
       "name": "Python",
-      "bytes": 988247
+      "bytes": 977726
     },
     {
       "name": "Rust",
