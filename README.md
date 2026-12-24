@@ -334,16 +334,16 @@ instruments. <b>10,000 migrant youths surveyed</b> across more than ten Indian s
 <!-- ═══════════════ TRIBAL RHYTHMS (auto-updated by .github/workflows/tribal-rhythms.yml) ═══════════════ -->
 
 <!-- TRIBAL-RHYTHMS:START -->
-<!-- tr-updated: 2026-12-23 -->
+<!-- tr-updated: 2026-12-24 -->
 <div align="center">
 <h2>Tribal Rhythms, latest on YouTube</h2>
-<p><sub><a href="https://www.youtube.com/@Tribal_Rhythms">@Tribal_Rhythms</a> · 15 latest uploads · 1.6K views across them · last updated 2026-12-23 (IST)</sub></p>
+<p><sub><a href="https://www.youtube.com/@Tribal_Rhythms">@Tribal_Rhythms</a> · 15 latest uploads · 1.6K views across them · last updated 2026-12-24 (IST)</sub></p>
 <table>
   <tr>
     <td align="center" width="20%" valign="top">
       <a href="https://www.youtube.com/shorts/syUXBqKqbpc"><img src="https://i.ytimg.com/vi/syUXBqKqbpc/hqdefault.jpg" alt="Nine Stones Wake Before the Storm #Shorts" width="100%"></a><br>
       <sub><a href="https://www.youtube.com/shorts/syUXBqKqbpc"><b>Nine Stones Wake Before the Storm #Shorts</b></a></sub><br>
-      <sub>16 Dec 2026 · 365 views</sub>
+      <sub>16 Dec 2026 · 366 views</sub>
     </td>
     <td align="center" width="20%" valign="top">
       <a href="https://www.youtube.com/shorts/5UZOsj1_2tY"><img src="https://i.ytimg.com/vi/5UZOsj1_2tY/hqdefault.jpg" alt="Celtic Tribal Drums 🔥 Wait for the drop #Shorts" width="100%"></a><br>
