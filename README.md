@@ -334,16 +334,16 @@ instruments. <b>10,000 migrant youths surveyed</b> across more than ten Indian s
 <!-- ═══════════════ TRIBAL RHYTHMS (auto-updated by .github/workflows/tribal-rhythms.yml) ═══════════════ -->
 
 <!-- TRIBAL-RHYTHMS:START -->
-<!-- tr-updated: 2026-12-30 -->
+<!-- tr-updated: 2026-12-31 -->
 <div align="center">
 <h2>Tribal Rhythms, latest on YouTube</h2>
-<p><sub><a href="https://www.youtube.com/@Tribal_Rhythms">@Tribal_Rhythms</a> · 15 latest uploads · 1.6K views across them · last updated 2026-12-30 (IST)</sub></p>
+<p><sub><a href="https://www.youtube.com/@Tribal_Rhythms">@Tribal_Rhythms</a> · 15 latest uploads · 1.6K views across them · last updated 2026-12-31 (IST)</sub></p>
 <table>
   <tr>
     <td align="center" width="20%" valign="top">
       <a href="https://www.youtube.com/watch?v=k3cELazj5OM"><img src="https://i.ytimg.com/vi/k3cELazj5OM/hqdefault.jpg" alt="Fight Music That Feels Illegal 🔥 Ritual of the First Fire" width="100%"></a><br>
       <sub><a href="https://www.youtube.com/watch?v=k3cELazj5OM"><b>Fight Music That Feels Illegal 🔥 Ritual of the First Fire</b></a></sub><br>
-      <sub>27 Dec 2026 · 11 views</sub>
+      <sub>27 Dec 2026 · 14 views</sub>
     </td>
     <td align="center" width="20%" valign="top">
       <a href="https://www.youtube.com/shorts/syUXBqKqbpc"><img src="https://i.ytimg.com/vi/syUXBqKqbpc/hqdefault.jpg" alt="Nine Stones Wake Before the Storm #Shorts" width="100%"></a><br>
@@ -358,7 +358,7 @@ instruments. <b>10,000 migrant youths surveyed</b> across more than ten Indian s
     <td align="center" width="20%" valign="top">
       <a href="https://www.youtube.com/watch?v=6vpE7UXd2aY"><img src="https://i.ytimg.com/vi/6vpE7UXd2aY/hqdefault.jpg" alt="Celtic War Drums &amp; Deep Bass 🔥 Stone Circle Rising (Raise the Stones II)" width="100%"></a><br>
       <sub><a href="https://www.youtube.com/watch?v=6vpE7UXd2aY"><b>Celtic War Drums &amp; Deep Bass 🔥 Stone Circle Rising (Raise the Stones II)</b></a></sub><br>
-      <sub>15 Dec 2026 · 49 views</sub>
+      <sub>15 Dec 2026 · 55 views</sub>
     </td>
     <td align="center" width="20%" valign="top">
       <a href="https://www.youtube.com/watch?v=SbYbuzmz1Is"><img src="https://i.ytimg.com/vi/SbYbuzmz1Is/hqdefault.jpg" alt="Primal Tribal Drums &amp; Deep Bass 🔥 Ritual of the First Fire (140 BPM)" width="100%"></a><br>
