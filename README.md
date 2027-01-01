@@ -334,12 +334,22 @@ instruments. <b>10,000 migrant youths surveyed</b> across more than ten Indian s
 <!-- ═══════════════ TRIBAL RHYTHMS (auto-updated by .github/workflows/tribal-rhythms.yml) ═══════════════ -->
 
 <!-- TRIBAL-RHYTHMS:START -->
-<!-- tr-updated: 2026-12-31 -->
+<!-- tr-updated: 2027-01-01 -->
 <div align="center">
 <h2>Tribal Rhythms, latest on YouTube</h2>
-<p><sub><a href="https://www.youtube.com/@Tribal_Rhythms">@Tribal_Rhythms</a> · 15 latest uploads · 1.6K views across them · last updated 2026-12-31 (IST)</sub></p>
+<p><sub><a href="https://www.youtube.com/@Tribal_Rhythms">@Tribal_Rhythms</a> · 15 latest uploads · 1.5K views across them · last updated 2027-01-01 (IST)</sub></p>
 <table>
   <tr>
+    <td align="center" width="20%" valign="top">
+      <a href="https://www.youtube.com/shorts/Ei2wy9LysMw"><img src="https://i.ytimg.com/vi/Ei2wy9LysMw/hqdefault.jpg" alt="Dhadkan 🌍 one heartbeat, four corners of the world #Shorts" width="100%"></a><br>
+      <sub><a href="https://www.youtube.com/shorts/Ei2wy9LysMw"><b>Dhadkan 🌍 one heartbeat, four corners of the world #Shorts</b></a></sub><br>
+      <sub>31 Dec 2026 · 41 views</sub>
+    </td>
+    <td align="center" width="20%" valign="top">
+      <a href="https://www.youtube.com/watch?v=T9_fUG5gbTc"><img src="https://i.ytimg.com/vi/T9_fUG5gbTc/hqdefault.jpg" alt="World Drums Anthem 🌍 Dhadkan - One Heartbeat (104 BPM)" width="100%"></a><br>
+      <sub><a href="https://www.youtube.com/watch?v=T9_fUG5gbTc"><b>World Drums Anthem 🌍 Dhadkan - One Heartbeat (104 BPM)</b></a></sub><br>
+      <sub>31 Dec 2026 · 23 views</sub>
+    </td>
     <td align="center" width="20%" valign="top">
       <a href="https://www.youtube.com/watch?v=k3cELazj5OM"><img src="https://i.ytimg.com/vi/k3cELazj5OM/hqdefault.jpg" alt="Fight Music That Feels Illegal 🔥 Ritual of the First Fire" width="100%"></a><br>
       <sub><a href="https://www.youtube.com/watch?v=k3cELazj5OM"><b>Fight Music That Feels Illegal 🔥 Ritual of the First Fire</b></a></sub><br>
@@ -354,16 +364,6 @@ instruments. <b>10,000 migrant youths surveyed</b> across more than ten Indian s
       <a href="https://www.youtube.com/shorts/5UZOsj1_2tY"><img src="https://i.ytimg.com/vi/5UZOsj1_2tY/hqdefault.jpg" alt="Celtic Tribal Drums 🔥 Wait for the drop #Shorts" width="100%"></a><br>
       <sub><a href="https://www.youtube.com/shorts/5UZOsj1_2tY"><b>Celtic Tribal Drums 🔥 Wait for the drop #Shorts</b></a></sub><br>
       <sub>15 Dec 2026 · 582 views</sub>
-    </td>
-    <td align="center" width="20%" valign="top">
-      <a href="https://www.youtube.com/watch?v=6vpE7UXd2aY"><img src="https://i.ytimg.com/vi/6vpE7UXd2aY/hqdefault.jpg" alt="Celtic War Drums &amp; Deep Bass 🔥 Stone Circle Rising (Raise the Stones II)" width="100%"></a><br>
-      <sub><a href="https://www.youtube.com/watch?v=6vpE7UXd2aY"><b>Celtic War Drums &amp; Deep Bass 🔥 Stone Circle Rising (Raise the Stones II)</b></a></sub><br>
-      <sub>15 Dec 2026 · 55 views</sub>
-    </td>
-    <td align="center" width="20%" valign="top">
-      <a href="https://www.youtube.com/watch?v=SbYbuzmz1Is"><img src="https://i.ytimg.com/vi/SbYbuzmz1Is/hqdefault.jpg" alt="Primal Tribal Drums &amp; Deep Bass 🔥 Ritual of the First Fire (140 BPM)" width="100%"></a><br>
-      <sub><a href="https://www.youtube.com/watch?v=SbYbuzmz1Is"><b>Primal Tribal Drums &amp; Deep Bass 🔥 Ritual of the First Fire (140 BPM)</b></a></sub><br>
-      <sub>12 Dec 2026 · 5 views</sub>
     </td>
   </tr>
 </table>
