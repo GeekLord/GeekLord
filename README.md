@@ -334,21 +334,21 @@ instruments. <b>10,000 migrant youths surveyed</b> across more than ten Indian s
 <!-- ═══════════════ TRIBAL RHYTHMS (auto-updated by .github/workflows/tribal-rhythms.yml) ═══════════════ -->
 
 <!-- TRIBAL-RHYTHMS:START -->
-<!-- tr-updated: 2027-01-01 -->
+<!-- tr-updated: 2027-01-02 -->
 <div align="center">
 <h2>Tribal Rhythms, latest on YouTube</h2>
-<p><sub><a href="https://www.youtube.com/@Tribal_Rhythms">@Tribal_Rhythms</a> · 15 latest uploads · 1.5K views across them · last updated 2027-01-01 (IST)</sub></p>
+<p><sub><a href="https://www.youtube.com/@Tribal_Rhythms">@Tribal_Rhythms</a> · 15 latest uploads · 1.5K views across them · last updated 2027-01-02 (IST)</sub></p>
 <table>
   <tr>
     <td align="center" width="20%" valign="top">
       <a href="https://www.youtube.com/shorts/Ei2wy9LysMw"><img src="https://i.ytimg.com/vi/Ei2wy9LysMw/hqdefault.jpg" alt="Dhadkan 🌍 one heartbeat, four corners of the world #Shorts" width="100%"></a><br>
       <sub><a href="https://www.youtube.com/shorts/Ei2wy9LysMw"><b>Dhadkan 🌍 one heartbeat, four corners of the world #Shorts</b></a></sub><br>
-      <sub>31 Dec 2026 · 41 views</sub>
+      <sub>31 Dec 2026 · 44 views</sub>
     </td>
     <td align="center" width="20%" valign="top">
       <a href="https://www.youtube.com/watch?v=T9_fUG5gbTc"><img src="https://i.ytimg.com/vi/T9_fUG5gbTc/hqdefault.jpg" alt="World Drums Anthem 🌍 Dhadkan - One Heartbeat (104 BPM)" width="100%"></a><br>
       <sub><a href="https://www.youtube.com/watch?v=T9_fUG5gbTc"><b>World Drums Anthem 🌍 Dhadkan - One Heartbeat (104 BPM)</b></a></sub><br>
-      <sub>31 Dec 2026 · 23 views</sub>
+      <sub>31 Dec 2026 · 58 views</sub>
     </td>
     <td align="center" width="20%" valign="top">
       <a href="https://www.youtube.com/watch?v=k3cELazj5OM"><img src="https://i.ytimg.com/vi/k3cELazj5OM/hqdefault.jpg" alt="Fight Music That Feels Illegal 🔥 Ritual of the First Fire" width="100%"></a><br>
@@ -358,12 +358,12 @@ instruments. <b>10,000 migrant youths surveyed</b> across more than ten Indian s
     <td align="center" width="20%" valign="top">
       <a href="https://www.youtube.com/shorts/syUXBqKqbpc"><img src="https://i.ytimg.com/vi/syUXBqKqbpc/hqdefault.jpg" alt="Nine Stones Wake Before the Storm #Shorts" width="100%"></a><br>
       <sub><a href="https://www.youtube.com/shorts/syUXBqKqbpc"><b>Nine Stones Wake Before the Storm #Shorts</b></a></sub><br>
-      <sub>16 Dec 2026 · 367 views</sub>
+      <sub>16 Dec 2026 · 368 views</sub>
     </td>
     <td align="center" width="20%" valign="top">
       <a href="https://www.youtube.com/shorts/5UZOsj1_2tY"><img src="https://i.ytimg.com/vi/5UZOsj1_2tY/hqdefault.jpg" alt="Celtic Tribal Drums 🔥 Wait for the drop #Shorts" width="100%"></a><br>
       <sub><a href="https://www.youtube.com/shorts/5UZOsj1_2tY"><b>Celtic Tribal Drums 🔥 Wait for the drop #Shorts</b></a></sub><br>
-      <sub>15 Dec 2026 · 582 views</sub>
+      <sub>15 Dec 2026 · 583 views</sub>
     </td>
   </tr>
 </table>
